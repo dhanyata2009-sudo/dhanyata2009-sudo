@@ -40,15 +40,15 @@
 </tr>
 <tr>
 <td><b>Focus</b></td>
-<td>Software Development • Full-Stack Development • AI/ML</td>
+<td>Software Development • Full-Stack Development • AI/ML • Software Testing</td>
 </tr>
 <tr>
 <td><b>Interests</b></td>
-<td>Prompt Engineering • Manual Testing • Problem Solving</td>
+<td>Web Development • Prompt Engineering • Manual Testing • Problem Solving</td>
 </tr>
 <tr>
 <td><b>Currently Learning</b></td>
-<td>Advanced JavaScript • Backend Development • AI Integration</td>
+<td>Advanced JavaScript • Advanced Backend Development • AI Integration • Automation Testing • Python for Machine Learning </td>
 </tr>
 </table>
 
