@@ -20,28 +20,43 @@
 </div>
 
 ---
+
+<h2 align="center">👋 About Me</h2>
+
 <div align="center">
 
-## 👋 About Me
-</div>
-```yaml
-name: Dhanyata Saharsh Kate
-role: Diploma Computer Engineering Student
-location: Mumbai, India
-focus:
-  - Software Development
-  - Full-Stack Development
-  - Artificial Intelligence
-  - Prompt Engineering
-  - Manual Testing
-  - Problem Solving
-currently_learning:
-  - Advanced JavaScript
-  - Backend Development
-  - AI Integration
-```
+<table>
+<tr>
+<td><b>Name</b></td>
+<td>Dhanyata Saharsh Kate</td>
+</tr>
+<tr>
+<td><b>Role</b></td>
+<td>Diploma Computer Engineering Student</td>
+</tr>
+<tr>
+<td><b>Location</b></td>
+<td>Mumbai, India 🇮🇳</td>
+</tr>
+<tr>
+<td><b>Focus</b></td>
+<td>Software Development • Full-Stack Development • AI/ML</td>
+</tr>
+<tr>
+<td><b>Interests</b></td>
+<td>Prompt Engineering • Manual Testing • Problem Solving</td>
+</tr>
+<tr>
+<td><b>Currently Learning</b></td>
+<td>Advanced JavaScript • Backend Development • AI Integration</td>
+</tr>
+</table>
 
-I'm a Computer Engineering student passionate about software development and AI technologies. I enjoy building practical projects, exploring new tools, and continuously improving my technical skills.
+</div>
+
+<p align="center">
+  I'm passionate about software development and AI technologies. I enjoy building practical projects, exploring new tools, and continuously improving my technical skills.
+</p>
 
 ---
 
