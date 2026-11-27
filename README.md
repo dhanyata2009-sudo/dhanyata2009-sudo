@@ -6,20 +6,34 @@
 ### Computer Engineering Student 🎓
 **Software Development | Full-Stack Development | AI & ML**
 
+
+**Building Tomorrow's Tech, Today.**
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=dhanyata2009-sudo&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/dhanyata2009-sudo?label=FOLLOWERS&style=for-the-badge&color=blue" />
+<img src="https://img.shields.io/github/stars/dhanyata2009-sudo?label=TOTAL%20STARS&style=for-the-badge&color=orange" />
+</p>
+
+
+
 </div>
 
 ---
+<div align="center">
 
 ## 👋 About Me
-
+</div>
 ```yaml
-name: Dhanyata Kate
+name: Dhanyata Saharsh Kate
 role: Diploma Computer Engineering Student
 location: Mumbai, India
 focus:
   - Software Development
   - Full-Stack Development
   - Artificial Intelligence
+  - Prompt Engineering
+  - Manual Testing
   - Problem Solving
 currently_learning:
   - Advanced JavaScript
@@ -31,9 +45,10 @@ I'm a Computer Engineering student passionate about software development and AI 
 
 ---
 
+<div align="center">
 
 ## 🛠️ Technical Skills
-
+</div>
 ### 💻 Frontend Development
 
 <p>
@@ -78,8 +93,10 @@ I'm a Computer Engineering student passionate about software development and AI 
 
 
 ---
+<div align="center">
 
 ## 🚀 Projects
+</div>
 
 ### DRAG.ai – AI-Powered Content Generator
 
@@ -107,25 +124,35 @@ A browser-based application that recognises sign language gestures using real-ti
 
 ---
 
+<div align="center">
+
 ## 🏆 Achievements & Certifications
+</div>
 
 - Selected for the next internal stage of my college hackathon.
 - Served as Team Leader during the hackathon.
-- Cleared two rounds of TECHNEX-25.
+- Cleared two rounds of TECHNEX-25(College level Tech Event).
 - IBM – Prompt Engineering for Everyone Certification.
 
 ---
 
+<div align="center">
+
 ## 🎓 Education
+</div>
 
 **Diploma in Computer Engineering**  
 Government Polytechnic Mumbai
 
+**SSC-10th Completion**
+Saraswati Mnadi High School
+
 ---
+
+<div align="center">
 
 ## 🤝 Connect With Me
 
-<div align="center">
 
 <a href="https://github.com/dhanyata2009-sudo">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
