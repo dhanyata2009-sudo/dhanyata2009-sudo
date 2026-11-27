@@ -31,17 +31,48 @@ I'm a Computer Engineering student passionate about software development and AI 
 
 ---
 
-## 💻 Technical Skills
+Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, React, Tailwind CSS |
-| Backend | Node.js, Express.js |
-| Database | MongoDB |
-| Programming | Python, JavaScript |
-| AI & APIs | Gemini API, MediaPipe, REST APIs |
-| Tools | Git, GitHub, Postman |
+Programming Languages
 
+
+
+
+Frontend Development
+
+
+
+
+
+
+Backend & Database
+
+
+
+
+
+
+AI & Developer Tools
+
+
+
+
+
+
+
+Core Competencies
+
+Problem Solving
+
+Logical Thinking
+
+API Integration
+
+Debugging
+
+Team Collaboration
+
+Prompt Engineering
 ---
 
 ## 🚀 Projects
