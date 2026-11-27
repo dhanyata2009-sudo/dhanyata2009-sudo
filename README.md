@@ -144,7 +144,7 @@ A browser-based application that recognises sign language gestures using real-ti
 **Diploma in Computer Engineering**  
 Government Polytechnic Mumbai
 
-**SSC-10th Completion**
+**SSC-10th Completion**   
 Saraswati Mnadi High School
 
 ---
